@@ -18,3 +18,11 @@ Under development.
 - Intelligent schedule generation
 - Task progress tracking
 - Persistent data storage
+
+## Engineering Principles
+
+- Build incrementally.
+- Prioritize reliability.
+- Test important functionality.
+- Kepp the architecture maintainable.
+- Document technical decisions.
